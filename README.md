@@ -1,6 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0ea5e9&height=210&section=header&text=Dinh%20Dinh%20Thanh&fontSize=52&fontColor=f8fafc&fontAlignY=38&desc=Full-stack%20Developer%20%E2%80%A2%20Applied%20AI%20%26%20RAG&descSize=20&descAlignY=60&descColor=38bdf8&animation=fadeIn" width="100%" alt="Dinh Dinh Thanh Banner" />
 
 <!-- Animated Subtitle -->
 <a href="https://github.com/dinhthanh143">
